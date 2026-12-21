@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores historical volcanic eruption records to identify volcanoes with the longest individual and cumulativer eruption durations.
+This project explores historical volcanic eruption records to identify volcanoes with the longest individual and cumulative eruption durations.
 
 Using Python and data analysis techniques, the project investigates eruption patterns, compares volcanic activity across different locations, and visualizes the geographical distribution of the most active volcanoes.
 
@@ -17,12 +17,12 @@ Using Python and data analysis techniques, the project investigates eruption pat
 ## Dataset
 
 This analysis uses two datasets :
-* volcano-list.csv : Volcano characteristics, geographical coordinates, coutry and elevation.
+* volcano-list.csv : Volcano characteristics, geographical coordinates, country and elevation.
 * volcanic-eruptions.csv : Historical eruption records, including start and end dates.
 
 ## Tools and Technologies 
 
-* Pyhton
+* Python
 * Pandas 
 * Matplotlib
 * Folium
@@ -30,8 +30,8 @@ This analysis uses two datasets :
 
 ## Key findings 
 
-* Santa Maria (Guatemala) has the longest individual recorded eruption, lasting approximatly 102.5 years.
-* Stomboli (Italy) has the highest cumulative recorded eruption, approximatly 161.75 years.
+* Santa Maria (Guatemala) has the longest individual recorded eruption, lasting approximately 102.5 years.
+* Stromboli (Italy) has the highest cumulative recorded eruption, approximatly 161.75 years.
 * Three of the five volcanoes with the highest cumulative eruption duration are located in Italy. 
 
 ## Visualizations 
