@@ -1,0 +1,42 @@
+Python cache
+
+pycache/
+*.py[cod]
+*$py.class
+
+Jupyter Notebook
+
+.ipynb_checkpoints/
+
+Virtual environments
+
+venv/
+.venv/
+env/
+
+macOS system files
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+IDE settings
+
+.vscode/
+.idea/
+
+Environment variables and secrets
+
+.env
+.env.*
+
+Temporary files
+
+*.tmp
+*.log
+
+Python distribution
+
+build/
+dist/
+*.egg-info/
